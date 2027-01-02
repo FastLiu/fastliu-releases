@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>FASTLIU RGB CONTROL</title>
+<meta name="claude:search" content="Trang tải FASTLIU RGB CONTROL, app chỉnh đèn RGB cho Windows. Có dàn sáu quạt chỉnh thử hiệu ứng và màu ngay trên trang, nút tải bộ cài, danh sách thiết bị đã thử, hướng dẫn cài. Nền chàm tối, ánh đèn neon tím, hồng, xanh.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="App Windows chỉnh đèn quạt, strimer, dải LED, main, card đồ họa và gear. Thử hiệu ứng ngay trên trang rồi tải về.">
+<meta name="theme-color" content="#100f30">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FASTLIU RGB CONTROL">
+<meta property="og:description" content="App Windows chỉnh đèn quạt, strimer, dải LED và gear. Thử hiệu ứng ngay trên trang rồi tải về.">
+<meta property="og:url" content="https://fastliu.github.io/fastliu-releases/">
+<meta property="og:image" content="https://fastliu.github.io/fastliu-releases/img/chia-se.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="font/Saira-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#tai">Tới nút tải</a>
+
+<div class="hero">
+  <canvas id="air" width="64" height="40" aria-hidden="true"></canvas>
+  <header>
+    <a class="brand" href="#top"><img src="img/icon.png" width="40" height="40" alt=""><span>FASTLIU<small>RGB CONTROL</small></span></a>
+    <nav aria-label="Trong trang">
+      <a href="#tinh-nang">Tính năng</a>
+      <a href="#thiet-bi">Thiết bị</a>
+      <a href="#cai-dat">Cách cài</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="intro">
+      <div>
+        <h1>Chỉnh đèn cả dàn máy trong một app</h1>
+        <p>Quạt, strimer, dải LED, main, card đồ họa, chuột, mic và bàn phím. Bấm thử trên dàn quạt bên dưới trước khi tải.</p>
+      </div>
+      <div class="get" id="tai">
+        <a class="btn" data-get href="https://github.com/FastLiu/fastliu-releases/releases/download/v0.68.0/FASTLIU-0.68.0-setup.exe">Tải cho Windows</a>
+        <p>Bản <span data-ver>0.68.0</span>, <span data-size>81 MB</span>. Windows 10 và 11, 64 bit.</p>
+        <p class="away" hidden>App chỉ chạy trên Windows. <button type="button" class="link" id="share">Chép link</button> để mở trên máy tính.</p>
+      </div>
+    </div>
+
+    <section class="rig" aria-label="Chỉnh thử dàn quạt">
+      <div class="stage"><canvas id="fans" role="img" aria-label="Sáu quạt đang sáng theo hiệu ứng bạn chọn"></canvas><div id="picks"></div></div>
+      <div class="desk">
+        <fieldset><legend id="scope">Hiệu ứng cho cả dàn</legend><div id="fx" class="chips"></div></fieldset>
+        <fieldset><legend>Màu</legend><div id="pal" class="chips"></div></fieldset>
+        <div class="slide"><label for="speed">Tốc độ</label><input id="speed" type="range" min="0" max="100" value="45"></div>
+      </div>
+      <p class="hint">Bấm vào một quạt để chỉnh riêng quạt đó. Đây là hình minh họa, app thật có nhiều hiệu ứng hơn.</p>
+    </section>
+  </main>
+</div>
+
+<section class="features" id="tinh-nang">
+  <div class="wrap">
+    <h2>Chỉnh tới từng quạt, từng vùng</h2>
+    <article class="wide">
+      <img src="img/phoi-mau.webp" width="1440" height="900" loading="lazy" alt="Trang hiệu ứng của app, dây strimer sáng tím, hồng, xanh với bảng phối màu bên phải">
+      <div>
+        <h3>Phối màu từ tâm ra hai bên</h3>
+        <p>Chọn màu riêng cho tâm, bên trái và bên phải của quạt. Strimer chỉnh được từng dải. Có 12 bộ màu làm sẵn, hoặc để app tự phối.</p>
+      </div>
+    </article>
+    <div class="pair">
+      <article>
+        <img src="img/nhieu-lop.webp" width="1440" height="900" loading="lazy" alt="Trang Multi-Layer với ba lớp hiệu ứng chồng lên nhau">
+        <h3>Chồng tới 8 lớp hiệu ứng</h3>
+        <p>Cho sao băng chạy trên nền nhịp thở, chọn cách trộn, rồi chép thành một đoạn mã gửi cho bạn bè dán vào app của họ.</p>
+      </article>
+      <article>
+        <img src="img/gear.webp" width="1440" height="900" loading="lazy" alt="Trang Gear đang chỉnh đèn và âm lượng của mic">
+        <h3>Chuột, mic, bàn phím</h3>
+        <p>Chỉnh đèn, DPI, gán nút, âm lượng mic và đổi phím mà không phải mở từng phần mềm của hãng.</p>
+      </article>
+    </div>
+    <article class="wide flip">
+      <img src="img/man-hinh.webp" width="831" height="425" loading="lazy" alt="16 theme cho màn hình nhỏ: Neon, Cực quang, Hoàng hôn 80s, Ngân hà và các theme khác">
+      <div>
+        <h3>Màn hình nhỏ trong thùng máy</h3>
+        <p>Đưa ảnh, GIF, video hoặc thông số máy lên màn. Có 36 theme làm sẵn, 20 theme trong đó đổi màu theo đèn quạt.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="devices" id="thiet-bi">
+  <div class="wrap">
+    <h2>Xem máy bạn có dùng được không</h2>
+    <p class="lead">App còn mới và mới thử trên ít máy. Muốn chỉnh quạt, strimer và dải LED, bạn cần hub Nollie 8. Chưa có hub, bạn vẫn mở app và chỉnh trên dàn giả lập được.</p>
+    <div class="lists">
+      <div>
+        <h3>Đã chạy trên máy thật</h3>
+        <dl>
+          <dt>Hub Nollie 8</dt><dd>Quạt, strimer, dải LED 5V 3 chân cắm vào hub</dd>
+          <dt>Main ASUS có AURA USB</dt><dd>Đèn gắn trên main. Đã thử trên ROG STRIX B760-G GAMING WIFI S</dd>
+          <dt>Card Colorful RTX 5070</dt><dd>Một màu cho cả card</dd>
+          <dt>Bàn phím Wobkey Rainy 75 V2</dt><dd>Đổi phím, macro, đèn, khi nối bằng dây</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Đang thử nghiệm</h3>
+        <p>App có phần chỉnh, nhưng chưa được xác nhận đủ trên món thật.</p>
+        <dl>
+          <dt>RAM có đèn</dt><dd>Cần phần mềm ASUS trên máy</dd>
+          <dt>Card NVIDIA khác</dt><dd>Một số mã của ASUS, MSI, Gigabyte, Colorful</dd>
+          <dt>Chuột và mic</dt><dd>Razer Naga V2 HyperSpeed, Glorious Model O Wireless, Maono PD100X</dd>
+          <dt>Bàn phím GravaStar Mercury V75</dt><dd>Bản thường, Pro và Lite</dd>
+          <dt>Màn hình nhỏ</dt><dd>Jungle Leopard HD 9.16 inch, ProFlow 360, Thermalright Levita Vision 360</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="install" id="cai-dat">
+  <div class="wrap">
+    <h2>Cài trong ba bước</h2>
+    <ol>
+      <li><h3>Tải và mở file</h3><p>File tên <b data-file>FASTLIU-0.68.0-setup.exe</b>. Bộ cài không cần quyền quản trị.</p></li>
+      <li><h3>Qua bảng cảnh báo của Windows</h3><p>App chưa mua chữ ký số nên Windows hiện bảng xanh. Bấm <b>Thông tin thêm</b> (More info), rồi <b>Vẫn chạy</b> (Run anyway).</p></li>
+      <li><h3>Bật đèn thật</h3><p>Thoát phần mềm đèn của hãng. Trong app, mở <b>Thiết bị</b>, bấm <b>Tìm hub</b>, <b>Dùng hub này</b>, rồi <b>Bật đèn thật</b>.</p></li>
+    </ol>
+    <div class="check">
+      <div>
+        <h3>Kiểm tra file trước khi mở</h3>
+        <p>Chỉ bấm Vẫn chạy với file tải từ trang này. Muốn chắc chắn, mở PowerShell ở thư mục chứa file, chạy lệnh dưới và so với mã SHA-256 bên cạnh.</p>
+        <code id="cmd">Get-FileHash FASTLIU-0.68.0-setup.exe</code>
+      </div>
+      <div>
+        <p>SHA-256 của bản <span data-ver>0.68.0</span></p>
+        <code id="sha">48CCE522FB213052AD11F12BE7C9518337BD310617A1BDC1D30F847763472B50</code>
+        <button type="button" class="soft" id="copy">Chép mã</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ask">
+  <div class="wrap">
+    <h2>Hỏi nhanh</h2>
+    <div>
+      <details><summary>Đóng cửa sổ app thì đèn có tắt không?</summary><p>Không. Phần điều khiển đèn vẫn chạy nền. Muốn thoát hẳn, bấm chuột phải vào biểu tượng FASTLIU cạnh đồng hồ rồi chọn Thoát.</p></details>
+      <details><summary>Cập nhật bản mới thế nào?</summary><p>App tự hỏi bản mới và chỉ tải khi bạn bấm Cập nhật ngay. File cập nhật phải có chữ ký đúng khóa nằm trong app thì mới được cài.</p></details>
+      <details><summary>Windows chặn hẳn, không có nút Vẫn chạy?</summary><p>Máy bạn có thể đang bật Smart App Control của Windows 11. Tính năng này chặn app chưa có chữ ký số, nên hiện bạn chưa cài FASTLIU trên máy đó được.</p></details>
+      <details><summary>Chơi game có chống gian lận thì sao?</summary><p>Bản này không cài driver vào Windows. Tuy vậy app chưa được thử với từng hệ thống chống gian lận, nên chưa thể cam kết. Nếu lo, hãy thoát hẳn app trước khi chơi.</p></details>
+      <details><summary>Gỡ app ở đâu?</summary><p>Vào Cài đặt Windows, mục Ứng dụng, chọn FASTLIU RGB CONTROL rồi Gỡ. Bộ gỡ sẽ hỏi bạn có muốn xóa luôn thiết lập và profile không.</p></details>
+      <details><summary>Gặp lỗi thì báo ở đâu?</summary><p>Bấm Báo lỗi trên thanh tiêu đề của app để tạo một file trên Desktop, xem lại nội dung, rồi gửi kèm mô tả ở <a href="https://github.com/FastLiu/fastliu-releases/issues">trang báo lỗi trên GitHub</a>. Ai cũng đọc được những gì bạn đăng ở đó.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><a class="btn" data-get href="https://github.com/FastLiu/fastliu-releases/releases/download/v0.68.0/FASTLIU-0.68.0-setup.exe">Tải cho Windows</a><a href="https://github.com/FastLiu/fastliu-releases/releases">Các bản trước và thay đổi</a></div>
+    <p>Tên sản phẩm và nhãn hiệu thuộc về từng hãng. FASTLIU là app độc lập, không do các hãng đó làm ra hay bảo trợ.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
